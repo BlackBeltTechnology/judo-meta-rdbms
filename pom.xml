@@ -50,6 +50,7 @@
         <project-shortname>judo-meta-rdbms</project-shortname>
         <project-repositoryId>BlackBeltTechnology/judo-meta-rdbms</project-repositoryId>
         <osgi-default-import>
+            com.google.common.*;version="[30.0,34)",
             org.osgi.framework;version="[1.8,2.0)",
             !lombok,
             javax.annotation;version="[1.0,2)",
