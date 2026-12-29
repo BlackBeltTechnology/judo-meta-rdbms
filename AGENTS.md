@@ -116,9 +116,9 @@ mvn clean install -P update-category-versions
 - **Maven 3.9.4+** with `${revision}` CI-friendly versioning and flatten-maven-plugin
 - **JUnit 5 (Jupiter) 5.9.1** — unit testing
 - **Pax Exam 4.13.5 + Karaf 4.4.7** — OSGi integration testing
-- **JaCoCo 0.8.12** — code coverage
+- **JaCoCo 0.8.16** — code coverage
 - **SonarQube 3.9.1** — static analysis
-- **Lombok 1.18.34** — annotation processing (not used in Eclipse plugin modules due to Tycho incompatibility)
+- **Lombok 1.18.48** — annotation processing (not used in Eclipse plugin modules due to Tycho incompatibility)
 
 ### Code generation pipeline
 - **EMF GenModel Generator 1.1.1+** — generates Helper and Builder classes from GenModels
