@@ -115,7 +115,7 @@
 		<jacoco.version>0.8.16</jacoco.version>
 
 		<judo-cli-api-version>1.0.0.20261229_014623_6b3652aa_develop</judo-cli-api-version>
-		<judo-zeta-version>1.0.0.20261229_220337_97429e7e_develop</judo-zeta-version>
+		<judo-zeta-version>1.0.0.20261229_235228_bff95709_develop</judo-zeta-version>
 
 	</properties>
 
