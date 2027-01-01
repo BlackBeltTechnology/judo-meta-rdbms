@@ -62,7 +62,7 @@ order — `model` produces the artifact every other module consumes.
 | `model` | `…rdbms.model`, `eclipse-plugin` | The metamodel and everything derived from it: the four Ecore/GenModel pairs plus `rdbms.aird`, the MWE2 workflow that regenerates `src-gen/`, the EVL validation and ETL incremental-diff scripts, and the hand-written runtime and CLI code under `src/main/java/`. Every other reactor module consumes or repackages this one. |
 | `model-test` | `…rdbms.model.test`, `jar` | JUnit 5 proof that the published API behaves: EVL validation outcomes, model querying, incremental transformation, and execution-context wiring. Depends on `model`, so it exercises the artifact rather than internals. Its fixture models and Epsilon fixtures have their own directory `AGENTS.md` records. |
 | `osgi` | `…rdbms.osgi`, `bundle` (Felix) | Repackages `model` for non-Eclipse OSGi containers via `maven-bundle-plugin`, embedding the models and Epsilon scripts and marking the Epsilon runtime imports optional. Ships the bundle tracker that discovers models through the `Rdbms-Models` manifest header and registers them as OSGi services. |
-| `osgi-itest` | `…rdbms.osgi.itest`, `jar` | Pax Exam 4.13.5 tests booting an Apache Karaf 4.4.7 container to assert the bundle really resolves there — model loading, service registration and bundle lifecycle, the check unit tests structurally cannot make. |
+| `osgi-itest` | `…rdbms.osgi.itest`, `jar` | Pax Exam 4.13.5 tests booting an Apache Karaf 4.5.1 container to assert the bundle really resolves there — model loading, service registration and bundle lifecycle, the check unit tests structurally cannot make. |
 | `feature` | `…rdbms.feature`, `eclipse-feature` | The installable Eclipse feature (`hu.blackbelt.judo.meta.rdbms.feature`) grouping the plugin for P2 installation into an IDE workspace. Pure descriptor module — no sources. |
 | `site` | `…rdbms.site`, `eclipse-repository` | Builds the P2 update site published for "Install New Software" and consumed as a P2 repository by downstream Tycho builds. Its category P2 URLs carry hardcoded versions — see the `update-category-versions` profile. |
 
@@ -115,7 +115,7 @@ mvn clean install -P update-category-versions
 ### Build & quality
 - **Maven 3.9.4+** with `${revision}` CI-friendly versioning and flatten-maven-plugin
 - **JUnit 5 (Jupiter) 5.9.1** — unit testing
-- **Pax Exam 4.13.5 + Karaf 4.4.7** — OSGi integration testing
+- **Pax Exam 4.13.5 + Karaf 4.5.1** — OSGi integration testing
 - **JaCoCo 0.8.16** — code coverage
 - **SonarQube 3.9.1** — static analysis
 - **Lombok 1.18.48** — annotation processing (not used in Eclipse plugin modules due to Tycho incompatibility)
