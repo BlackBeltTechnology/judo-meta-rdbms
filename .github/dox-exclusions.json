@@ -1,0 +1,10 @@
+[
+  {
+    "path": "model-test/src/test/model/incremental",
+    "reason": "Test data: input or expected output that tests read or compare"
+  },
+  {
+    "path": "model-test/src/test/resources",
+    "reason": "Test data: input or expected output that tests read or compare"
+  }
+]
